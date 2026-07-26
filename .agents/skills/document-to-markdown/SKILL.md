@@ -1,11 +1,11 @@
 ---
-name: "extract-info-from-documents"
-description: "Converts various document formats (PDF, DOCX, PPTX, XLSX, XLS, HTML, CSV, JSON, XML, EPUB, ZIP, MP3, WAV) into clean, structured Markdown using Microsoft MarkItDown (https://github.com/microsoft/markitdown). Triggers on 'Extract the information from this document', 'Extract info from PDF', '/extract-info-from-documents', or '/extract-info-from-pdf'."
+name: "document-to-markdown"
+description: "Converts various document formats (PDF, DOCX, PPTX, XLSX, XLS, HTML, CSV, JSON, XML, EPUB, ZIP, MP3, WAV) into clean, structured Markdown using Microsoft MarkItDown (https://github.com/microsoft/markitdown). Triggers on 'Extract the information from this document', 'Convert document to markdown', '/document-to-markdown', '/extract-info-from-pdf', or '/extract-info-from-documents'."
 ---
 
-# Extract Info from Documents Skill
+# Document to Markdown Skill
 
-This skill automates the process of extracting text, tables, structures, and metadata from various document types into clean, structured Markdown using Microsoft's [MarkItDown](https://github.com/microsoft/markitdown) utility. The extracted output is formatted with OKF YAML Frontmatter metadata and placed inside an `extracted-documents-catalog` directory.
+This skill automates the process of converting various document formats into clean, structured Markdown using Microsoft's [MarkItDown](https://github.com/microsoft/markitdown) utility. The extracted output is formatted with OKF YAML Frontmatter metadata and placed inside an `extracted-documents-catalog` directory.
 
 > [!NOTE]
 > **Repository Reference**: [Microsoft MarkItDown GitHub Repository](https://github.com/microsoft/markitdown)
@@ -52,7 +52,7 @@ When running for the first time or when extracting images from documents:
    - Standard conversion will run without LLM image captioning.
    - The user can enable LLM image captioning anytime using the custom command `/connect-llm` or by running:
      ```bash
-     python .agents\skills\extract-info-from-documents\scripts\extract.py --connect-llm
+     python .agents\skills\document-to-markdown\scripts\extract.py --connect-llm
      ```
 
 ---
@@ -63,7 +63,7 @@ Determine the path to the file the user wants to process.
 Execute the extraction script using relative paths based on your working directory:
 
 ```bash
-python .agents\skills\extract-info-from-documents\scripts\extract.py <input_document_path> extracted-documents-catalog
+python .agents\skills\document-to-markdown\scripts\extract.py <input_document_path> extracted-documents-catalog
 ```
 
 ---
