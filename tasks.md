@@ -1,9 +1,8 @@
-# Implementation Tasks: Skill Migration & Catalog Update
+# Tasks: Untrack & Gitignore `knowledge-catalog/`
 
-- [x] Task 1: Create feature branch `feature/migrate-webpage-to-okf-skills` and initialize `tasks.md`.
-- [x] Task 2: Copy the 3 skills (`index-categorize-okf-bundle`, `ingest-curate-okf-kb`, `query-okf-source-of-truth`) from `webpage-to-okf` into `.agents/skills/`.
-- [x] Task 3: Verify all 7 skill folders exist in `.agents/skills/` with complete files.
-- [x] Task 4: Update `README.md` to document all 7 skills in the repository catalog.
-- [x] Task 5: Validate Python scripts syntax and check file links.
-- [x] Task 6: Create detailed walkthrough guide for user review.
-- [x] Task 7: Upon user approval, commit, push, merge feature branch to `main`, publish to GitHub, and purge feature branch.
+- [x] Task 1: Create feature branch `feature/gitignore-knowledge-catalog` and initialize implementation plan and `tasks.md`.
+- [x] Task 2: Add `knowledge-catalog/` to `.gitignore`.
+- [x] Task 3: Remove `knowledge-catalog/` from Git tracking using `git rm -r --cached knowledge-catalog/`.
+- [x] Task 4: Verify local `knowledge-catalog/` files remain intact and `.gitignore` ignores `knowledge-catalog/`.
+- [x] Task 5: Write detailed Walkthrough Guide for user review.
+- [x] Task 6: Upon user approval: stage, commit, and push `feature/gitignore-knowledge-catalog`, merge to `main`, publish to GitHub, and purge feature branch.
