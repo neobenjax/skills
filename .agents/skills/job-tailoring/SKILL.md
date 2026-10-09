@@ -290,6 +290,10 @@ Follow these steps strictly. This skill uses a **Human-in-the-Loop** approach. A
 - **AUTHENTIC VOICE & ANTI-AI CHAINING**:
   - Cross-reference `.agents/skills/personal-writing-style/references/vocabulary.md`.
   - Ensure all tailored statements strictly eliminate banned AI buzzwords (`delve`, `testament`, `pivotal`, `crucial`, `furthermore`, `seamlessly`, etc.) and adhere to the candidate's authentic problem-solver voice.
+- **GROUND TRUTH EXPERIENCE INTEGRITY**:
+  - Strictly derive all professional experience from `knowledge-catalog/Personal Knowledge/`.
+  - **NEVER** fabricate, infer, or invent fictional freelance, consulting, or self-employed roles.
+  - If tailoring for an entry-level, career-pivot, or retail role, adapt the candidate's genuine employers and history by paraphrasing transferable soft skills (customer service, teamwork, computerized inventory, fast-paced attention to detail), rather than inventing unlisted positions.
 - **HUMAN-IN-THE-LOOP**: If the profile's experience lacks a specific and important skill or statement, pause and ask the user open questions to identify the achievement and statement. **Wait for the user's response.** Once the user responds, incorporate the feedback.
 - If additional details/statements were added during the Human-in-the-loop iteration, add those statements to the corresponding company and role sections to which they belong.
 - **Formatting & Ordering**: Group everything by `### [Company] - [Role]`. Within each section, place the bullets in the order they were collected: first the rephrased statements from Step 4, followed by the new statements from the Step 5 Human-in-the-loop iteration.
@@ -329,6 +333,10 @@ XYZ stands for Accomplished [X], as measured by [Y], by doing [Z]. It is a highl
   - **Impactful & Concise**: Keep it short enough to maintain the recruiter's interest, but compelling enough to drive them to review your resume.
   - **Authentic Voice & Chaining**: Cross-reference `.agents/skills/personal-writing-style/references/vocabulary.md` and `profile.md`. Adopt the author's direct, pragmatic, and humble tone.
   - **Strict Anti-AI & Natural Phrasing**: Eliminate all words in the Banned AI-isms table (`delve`, `testament`, `furthermore`, `subsequently`, etc.). **NEVER** use book-writing em dashes (`—`) in cover letters; use natural commas, conjunctions, or separate short sentences.
+  - **Dignity & Taboo Terminology**: **NEVER** use the words "survival job", "survival retail", or similar diminishing labels anywhere in resumes, cover letters, summaries, or application packages. Treat every role with professional dignity and genuine enthusiasm.
+  - **Avoid Repetitive Physical Buzzwords**: Do not repeat words like "stamina" across headings, bullets, and summaries. Use contextual synonyms: *physical fitness, endurance, resilience, strength & safe material handling*.
+  - **No Defensive Disclaimers**: In cover letters, never include apologetic or defensive preambles (e.g., cut *"Although my background is in X..."*). Lead with active transferable strengths.
+  - **Direct Hierarchy Addressing**: Address cover letters directly to the singular decision maker (e.g., `Store Manager`) rather than generic committees.
 - **HUMAN-IN-THE-LOOP**: If some details are needed to elaborate further, pause and ask the user questions. **Wait for the user's response.**
 - Once complete, save it in a file named `6 - Tailored Cover Letter.md` using standard Markdown frontmatter and place it in the folder created for this job application.
 
@@ -398,6 +406,7 @@ XYZ stands for Accomplished [X], as measured by [Y], by doing [Z]. It is a highl
   4. **Standardized Typography**: All body/general text (summaries, skills, bullets, education, availability) must strictly render at **`9.2pt`** with a uniform `1.30` line-height. Section titles at **`10.2pt`** (bold, uppercase). Name header at **`21pt`**.
   5. **Single-Line Synchronized Header**: Name + single-line contact bar (`white-space: nowrap; flex-wrap: nowrap; gap: 9px; font-size: 8.5pt;`) separated by dot spans.
   6. **ATS Compliance**: Standard semantic HTML structure, parseable plain text, no layout tables.
+  7. **Template Isolation Invariant**: When applying post-generation fine-tuning, spacing, or CSS adjustments requested by the user, edit **ONLY** the generated HTML output. Never modify shared master template files in `templates/` unless explicitly instructed to update the master source.
 
 ---
 
@@ -413,4 +422,6 @@ XYZ stands for Accomplished [X], as measured by [Y], by doing [Z]. It is a highl
      - **NEVER** use book-writing em dashes (`—`). Use natural commas, conversational conjunctions, or separate sentences.
   4. **Zero Inline Styles**: Prohibit `style="..."` attributes; use only class-based styles inside `<style>`.
   5. **Zero `!important`**: Prohibit `!important`.
+  6. **Template Isolation Invariant**: Apply subsequent user edits only to the generated file, preserving `cover-letter-template.html` intact.
+
 
