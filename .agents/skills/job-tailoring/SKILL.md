@@ -287,6 +287,9 @@ Follow these steps strictly. This skill uses a **Human-in-the-Loop** approach. A
 - **ACTION VERBS ENRICHMENT**:
   - Select strong action verbs from the `action_verbs` dictionary in the YAML frontmatter of this skill.
   - **CRITICAL**: To keep the resume dynamic and impactful, do NOT repeat the same action verb within the tailored experience bullet points.
+- **AUTHENTIC VOICE & ANTI-AI CHAINING**:
+  - Cross-reference `.agents/skills/personal-writing-style/references/vocabulary.md`.
+  - Ensure all tailored statements strictly eliminate banned AI buzzwords (`delve`, `testament`, `pivotal`, `crucial`, `furthermore`, `seamlessly`, etc.) and adhere to the candidate's authentic problem-solver voice.
 - **HUMAN-IN-THE-LOOP**: If the profile's experience lacks a specific and important skill or statement, pause and ask the user open questions to identify the achievement and statement. **Wait for the user's response.** Once the user responds, incorporate the feedback.
 - If additional details/statements were added during the Human-in-the-loop iteration, add those statements to the corresponding company and role sections to which they belong.
 - **Formatting & Ordering**: Group everything by `### [Company] - [Role]`. Within each section, place the bullets in the order they were collected: first the rephrased statements from Step 4, followed by the new statements from the Step 5 Human-in-the-loop iteration.
@@ -324,6 +327,8 @@ XYZ stands for Accomplished [X], as measured by [Y], by doing [Z]. It is a highl
   - **Business Case**: Frame yourself as a "business case" solution, highlighting why you are the best candidate to solve their specific challenges.
   - **Core Skills**: Emphasize previously demonstrated core skills that directly map to the job's main requirements.
   - **Impactful & Concise**: Keep it short enough to maintain the recruiter's interest, but compelling enough to drive them to review your resume.
+  - **Authentic Voice & Chaining**: Cross-reference `.agents/skills/personal-writing-style/references/vocabulary.md` and `profile.md`. Adopt the author's direct, pragmatic, and humble tone.
+  - **Strict Anti-AI & Natural Phrasing**: Eliminate all words in the Banned AI-isms table (`delve`, `testament`, `furthermore`, `subsequently`, etc.). **NEVER** use book-writing em dashes (`—`) in cover letters; use natural commas, conjunctions, or separate short sentences.
 - **HUMAN-IN-THE-LOOP**: If some details are needed to elaborate further, pause and ask the user questions. **Wait for the user's response.**
 - Once complete, save it in a file named `6 - Tailored Cover Letter.md` using standard Markdown frontmatter and place it in the folder created for this job application.
 
@@ -380,3 +385,32 @@ XYZ stands for Accomplished [X], as measured by [Y], by doing [Z]. It is a highl
   - **Weaknesses / Red Flags**: Any gaps, potential alignment issues, or areas of concern.
   - **Recommendations**: Concrete advice on how the candidate could improve the application further.
   - **Alignment Score**: A score from 1 to 100 on how likely this recruiter is to move the application to the interview stage.
+
+---
+
+### Step 11: 1-Pager Print-Ready HTML Resume Generation
+- **Source of Truth Template**: Read `.agents/skills/job-tailoring/templates/resume-template.html` and `.agents/skills/job-tailoring/references/html-print-and-ats-specification.md`.
+- **Target File**: Save as `./JOB Applications/[Company] - [Role]/[Company] - [Role] - Tailored Resume.html`.
+- **Mandatory Formatting Guardrails**:
+  1. **Strict 1-Page Layout**: Must fit completely on **exactly one page** when printed or exported to PDF (`@page { size: letter portrait; margin: 0.35in 0.45in; }`).
+  2. **Zero Inline Styles**: `style="..."` attributes are **STRICTLY FORBIDDEN**. All styling must use the embedded master `<style>` classes from the template.
+  3. **Zero `!important`**: Overrides using `!important` are forbidden.
+  4. **Standardized Typography**: All body/general text (summaries, skills, bullets, education, availability) must strictly render at **`9.2pt`** with a uniform `1.30` line-height. Section titles at **`10.2pt`** (bold, uppercase). Name header at **`21pt`**.
+  5. **Single-Line Synchronized Header**: Name + single-line contact bar (`white-space: nowrap; flex-wrap: nowrap; gap: 9px; font-size: 8.5pt;`) separated by dot spans.
+  6. **ATS Compliance**: Standard semantic HTML structure, parseable plain text, no layout tables.
+
+---
+
+### Step 12: 1-Pager Print-Ready HTML Cover Letter Generation
+- **Source of Truth Template**: Read `.agents/skills/job-tailoring/templates/cover-letter-template.html`.
+- **Target File**: Save as `./JOB Applications/[Company] - [Role]/[Company] - [Role] - Tailored Cover Letter.html`.
+- **Mandatory Formatting Guardrails**:
+  1. **Header Synchronization**: Use the exact same header markup, font sizes, gap spacing, and CSS classes as the resume so both documents share a synchronized visual identity.
+  2. **Page Calibration**: Sized strictly for single-page printing (`@page { size: letter portrait; margin: 0.5in 0.45in; }`).
+  3. **Voice Chaining & Natural Phrasing**:
+     - Cross-reference `.agents/skills/personal-writing-style/references/vocabulary.md`.
+     - Filter out all banned AI buzzwords (`delve`, `testament`, `furthermore`, `subsequently`, etc.).
+     - **NEVER** use book-writing em dashes (`—`). Use natural commas, conversational conjunctions, or separate sentences.
+  4. **Zero Inline Styles**: Prohibit `style="..."` attributes; use only class-based styles inside `<style>`.
+  5. **Zero `!important`**: Prohibit `!important`.
+

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{CANDIDATE_NAME}} - Cover Letter</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 0.5in 0.45in;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #22252a;
+    background-color: #fff;
+    line-height: 1.48;
+    font-size: 10.5pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .letter-container {
+    max-width: 8.0in;
+    margin: 0 auto;
+  }
+  /* Synchronized Header with Resume */
+  header {
+    border-bottom: 2px solid #2d5a3f;
+    padding-bottom: 6px;
+    margin-bottom: 18px;
+  }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3px;
+  }
+  h1 {
+    font-size: 21pt;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #1a3826;
+    text-transform: uppercase;
+  }
+  .contact-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    gap: 9px;
+    font-size: 8.5pt;
+    color: #4a5568;
+    align-items: center;
+  }
+  .contact-bar a {
+    color: #2d5a3f;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .dot-sep {
+    color: #cbd5e0;
+  }
+
+  .date-block {
+    margin-bottom: 16px;
+    font-size: 10pt;
+    color: #4a5568;
+  }
+  .recipient-block {
+    margin-bottom: 20px;
+    font-size: 10pt;
+    color: #2d3748;
+    line-height: 1.35;
+  }
+  .subject-line {
+    font-size: 11pt;
+    font-weight: 700;
+    color: #1a3826;
+    margin-bottom: 16px;
+    padding: 6px 10px;
+    background-color: #f2f7f4;
+    border-left: 3px solid #2d5a3f;
+  }
+  p {
+    margin-bottom: 14px;
+    text-align: justify;
+    color: #2d3748;
+  }
+  p strong {
+    color: #1a3826;
+  }
+  .closing {
+    margin-top: 24px;
+  }
+  .signature-name {
+    font-size: 12pt;
+    font-weight: 800;
+    color: #1a3826;
+    margin-top: 14px;
+  }
+  .signature-title {
+    font-size: 9.5pt;
+    color: #4a5568;
+  }
+
+  @media print {
+    body {
+      background: none;
+    }
+    .letter-container {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="letter-container">
+  <!-- Header (Identical to Resume) -->
+  <header>
+    <div class="header-top">
+      <h1>{{CANDIDATE_NAME}}</h1>
+    </div>
+    <div class="contact-bar">
+      {{CONTACT_BAR}}
+    </div>
+  </header>
+
+  <div class="date-block">{{DATE}}</div>
+
+  <div class="recipient-block">
+    {{RECIPIENT_BLOCK}}
+  </div>
+
+  <div class="subject-line">
+    {{SUBJECT_LINE}}
+  </div>
+
+  {{BODY_PARAGRAPHS}}
+
+  <div class="closing">
+    Sincerely,
+    <div class="signature-name">{{CANDIDATE_NAME}}</div>
+    <div class="signature-title">{{SIGNATURE_CONTACT}}</div>
+  </div>
+</div>
+
+</body>
+</html>
