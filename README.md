@@ -6,11 +6,11 @@ A comprehensive repository of Antigravity AI Agent Skills designed for knowledge
 
 ## 📚 Overview
 
-This catalog contains **7 specialized Agent Skills** that extend AI agent capabilities for workspace-specific tasks, document processing, and structured knowledge management.
+This catalog contains **8 specialized Agent Skills** that extend AI agent capabilities for workspace-specific tasks, document processing, authentic writing style reproduction, and structured knowledge management.
 
 ---
 
-## 🛠️ Available Skills (7 Total)
+## 🛠️ Available Skills (8 Total)
 
 | Skill Name | Trigger / Usage | Description | Skill Location |
 | :--- | :--- | :--- | :--- |
@@ -18,8 +18,9 @@ This catalog contains **7 specialized Agent Skills** that extend AI agent capabi
 | **Document to Markdown** | `/document-to-markdown`, `/extract-info-from-pdf` | Converts documents (PDF, DOCX, PPTX, XLSX, HTML, CSV, JSON, Audio, etc.) to structured Markdown using Microsoft MarkItDown. | [SKILL.md](file:///.agents/skills/document-to-markdown/SKILL.md) |
 | **Index & Categorize OKF Bundle** | *"Categorize and index the articles in scaffold/processed"* | Copies & categorizes Knowledge Base files, generating `index.md` and `index.json` catalogs with internal relative links. | [SKILL.md](file:///.agents/skills/index-categorize-okf-bundle/SKILL.md) |
 | **Ingest & Curate OKF KB** | *"Ingest"*, *"curate"*, *"sanitize"*, *"route"* raw imports | Ingests raw webpage Markdown copy-pastes, sanitizes HTML, converts filenames to lower-dash-case, auto-routes to taxonomy folders, and validates schema compliance. | [SKILL.md](file:///.agents/skills/ingest-curate-okf-kb/SKILL.md) |
-| **Job Tailoring** | `/job-tailoring` | Human-in-the-loop assistant to tailor resumes, generate P-A-R statements, write cover letters, and create research briefs for job applications. | [SKILL.md](file:///.agents/skills/job-tailoring/SKILL.md) |
+| **Job Tailoring** | `/job-tailoring` | Human-in-the-loop assistant to tailor resumes, generate P-A-R statements, write cover letters, produce print-ready 1-pager HTML templates, and create research briefs. | [SKILL.md](file:///.agents/skills/job-tailoring/SKILL.md) |
 | **Personal Knowledge** | *"Who am I"*, *"Where do I work"*, *"What is my experience"* | Answers personal questions about the user by querying local Open Knowledge Format (OKF) files in `knowledge-catalog/`. | [SKILL.md](file:///.agents/skills/personal-knowledge/SKILL.md) |
+| **Personal Writing Style** | `/write-in-my-voice`, `/personal-writing-style`, drafting emails/cover letters | Drafts, rewrites, and proofreads text in the author's authentic voice. Enforces strict anti-AI word filters, features an Onboarding Wizard, and self-evolves from user prompts with a confirmation gate. | [SKILL.md](file:///.agents/skills/personal-writing-style/SKILL.md) |
 | **Query OKF Source of Truth** | *"Query"*, *"search"*, or *"consult"* the Knowledge Base | Mandates checking root `knowledge-catalog/` collections first as the primary source of truth before answering queries, citing relative links. | [SKILL.md](file:///.agents/skills/query-okf-source-of-truth/SKILL.md) |
 
 ---
@@ -36,6 +37,7 @@ This catalog contains **7 specialized Agent Skills** that extend AI agent capabi
 │       ├── ingest-curate-okf-kb/
 │       ├── job-tailoring/
 │       ├── personal-knowledge/
+│       ├── personal-writing-style/
 │       └── query-okf-source-of-truth/
 ├── extracted-documents-catalog/
 ├── knowledge-catalog/
@@ -69,14 +71,19 @@ This catalog contains **7 specialized Agent Skills** that extend AI agent capabi
 ### 5. Job Tailoring
 - **Location**: `.agents/skills/job-tailoring/`
 - **Triggers**: `/job-tailoring`, "help me to tailor my resume..."
-- **Features**: 9-step human-in-the-loop workflow creating job description breakdowns, matching summaries, P-A-R tailored statements, cover letters, market assessments (Ontario focus), and interview prep.
+- **Features**: 12-step human-in-the-loop workflow creating job description breakdowns, matching summaries, P-A-R tailored statements, cover letters, market assessments, interview prep, and master 1-pager print-ready HTML resume and cover letter generation (0 inline styles, 0 `!important`, ATS-compliant).
 
 ### 6. Personal Knowledge
 - **Location**: `.agents/skills/personal-knowledge/`
 - **Triggers**: "who am I", "where do I live", "what is my name", etc.
 - **Features**: Privacy-first, local query system reading `knowledge-catalog/personal_info.md`, `education.md`, and `experience.md` to respond with verified personal context.
 
-### 7. Query OKF Source of Truth
+### 7. Personal Writing Style
+- **Location**: `.agents/skills/personal-writing-style/`
+- **Triggers**: `/write-in-my-voice`, `/personal-writing-style`, drafting emails, cover letters, reflections
+- **Features**: Drafts and edits in the user's authentic cadence and tone. Enforces a strict anti-AI word blacklist, eliminates book-writing em-dashes, provides a 4-step Onboarding Wizard for new users, keeps personal profiles private via `.gitignore`, and continuously evolves with a human-in-the-loop confirmation gate and payload boundary quarantine.
+
+### 8. Query OKF Source of Truth
 - **Location**: `.agents/skills/query-okf-source-of-truth/`
 - **Triggers**: "query", "search", "consult" Knowledge Base, or asking domain questions
 - **Features**: Enforces ground truth retrieval protocol. Reads `index.json` and `index.md` first before formulating answers, requiring relative Markdown file citations.
@@ -89,4 +96,5 @@ This catalog contains **7 specialized Agent Skills** that extend AI agent capabi
 - **Microsoft MarkItDown:** [MarkItDown Repository](https://github.com/microsoft/markitdown)
 
 ---
-*Maintained by [@neobenjax](https://github.com/neobenjax).*
+*Version 1.2.0 • Maintained by [@neobenjax](https://github.com/neobenjax).*
+
