@@ -41,6 +41,7 @@ This catalog contains **8 specialized Agent Skills** that extend AI agent capabi
 │       └── query-okf-source-of-truth/
 ├── extracted-documents-catalog/
 ├── knowledge-catalog/
+├── AGENTS.md
 └── tasks.md
 ```
 
@@ -96,5 +97,5 @@ This catalog contains **8 specialized Agent Skills** that extend AI agent capabi
 - **Microsoft MarkItDown:** [MarkItDown Repository](https://github.com/microsoft/markitdown)
 
 ---
-*Version 1.2.0 • Maintained by [@neobenjax](https://github.com/neobenjax).*
+*Version 1.2.1 • Maintained by [@neobenjax](https://github.com/neobenjax).*
 
